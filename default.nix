@@ -24,7 +24,7 @@
 
 stdenv.mkDerivation {
   pname = "araneola";
-  version = "0.2.12";
+  version = "0.2.13";
 
   src = ./.;
 

@@ -3,6 +3,14 @@
 #+email: jjbigorra@gmail.com
 #+options: toc:nil
 
+* 0.2.13 (2026-11-29)
+
+** Changed
+
+- =channels.scm= pins the jointhefreeworld channel at its v2.0.2 revision:
+  guile-dokgen 0.23.2 where the pin carried 0.11.0, and the rest of the
+  collection at the same commit.
+
 * 0.2.12 (2026-11-26)
 
 ** Changed
