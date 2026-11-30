@@ -107,3 +107,5 @@ guile -L src -L . tests/run-tests.scm
 %{_datadir}/araneola/scripts/log.bash
 
 %changelog
+* Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.16
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
