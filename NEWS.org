@@ -3,6 +3,12 @@
 #+email: jjbigorra@gmail.com
 #+options: toc:nil
 
+* 0.2.15 (2026-11-30)
+
+** Changed
+
+- Continuous integration: every pull request now runs the suite on Byggsteg.
+
 * 0.2.14 (2026-11-30)
 
 ** Changed
