@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           araneola
-Version:        0.2.17
+Version:        0.2.18
 Release:        0
 Summary:        Web crawler and sitemap generator written in Guile Scheme
 License:        MIT
@@ -107,6 +107,8 @@ guile -L src -L . tests/run-tests.scm
 %{_datadir}/araneola/scripts/log.bash
 
 %changelog
+* Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.18
+- Every asset ~dokgen~ writes is copied beside the chapter, so a published API reference no longer 404s on ~dokgen-index.json~ and ~dokgen-mermaid.js~.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.17
 - Builds against Guix master at ecbebf72 and the channel that carries jointhefreeworld 2.0.9; nothing else changed.
 * Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.16
