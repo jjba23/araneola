@@ -1,3 +1,9 @@
+araneola (0.2.17-1) unstable; urgency=medium
+
+  * Builds against Guix master at ecbebf72 and the channel that carries jointhefreeworld 2.0.9; nothing else changed.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Wed, 02 Dec 2026 13:58:25 +0100
+
 araneola (0.2.16-1) unstable; urgency=medium
 
   * The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.

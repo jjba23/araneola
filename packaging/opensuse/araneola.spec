@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           araneola
-Version:        0.0.5
+Version:        0.2.17
 Release:        0
 Summary:        Web crawler and sitemap generator written in Guile Scheme
 License:        MIT
@@ -107,5 +107,7 @@ guile -L src -L . tests/run-tests.scm
 %{_datadir}/araneola/scripts/log.bash
 
 %changelog
+* Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.17
+- Builds against Guix master at ecbebf72 and the channel that carries jointhefreeworld 2.0.9; nothing else changed.
 * Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.16
 - The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
